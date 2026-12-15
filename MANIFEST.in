@@ -1,0 +1,5 @@
+include README.en.md benchmark.py
+recursive-include tests *.py
+recursive-include examples *.py *.json *.png *.jpg
+recursive-include docs *.md *.gif
+global-exclude *.pyc

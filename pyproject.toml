@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ticketgl"
+version = "0.1.0"
+description = "A frame-addressable 2D motion graphics renderer using ModernGL and FFmpeg"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "freeznight"}]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["video", "motion-graphics", "opengl", "compositing", "ffmpeg"]
+dependencies = ["moderngl>=5.10,<6", "Pillow>=10.3"]
+
+[project.scripts]
+ticketgl = "ticketgl.cli:main"
+
+[project.urls]
+Repository = "https://github.com/freeznight/ticketgl"
+Issues = "https://github.com/freeznight/ticketgl/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
